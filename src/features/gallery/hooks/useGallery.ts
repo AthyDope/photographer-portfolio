@@ -1,6 +1,6 @@
 import { useState, useMemo } from 'react';
 import { mockGallery } from '../data';
-import type { Category, GalleryImage } from '../data';
+import type { Category } from '../data';
 
 export const useGallery = () => {
   const [activeCategory, setActiveCategory] = useState<Category>('All');

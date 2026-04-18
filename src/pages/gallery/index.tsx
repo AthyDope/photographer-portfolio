@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useGallery } from '../../features/gallery/hooks/useGallery';
 import CategoryFilter from '../../features/gallery/components/CategoryFilter';
